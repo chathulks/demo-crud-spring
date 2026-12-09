@@ -2,6 +2,7 @@ package edu.eshop.dto;
 
 import lombok.*;
 
+@Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
